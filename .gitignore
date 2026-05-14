@@ -1,0 +1,22 @@
+# Node
+node_modules/
+.expo/
+frontend/.expo/
+frontend/dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+backend/.venv/
+
+# env
+.env
+*.env
+
+# uploads
+backend/uploads/
+
+# IDE
+.vscode/
+.idea/
